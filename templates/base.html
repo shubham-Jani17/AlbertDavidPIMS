@@ -1,0 +1,25 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AlbertDavid PIMS</title>
+  <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+  <nav>
+    <a href="{% url 'core:index' %}">Home</a>
+    <a href="{% url 'products:index' %}">Products</a>
+    <a href="{% url 'services:index' %}">Services</a>
+    <a href="{% url 'enquiries:index' %}">Enquiry</a>
+    <a href="{% url 'distributors:index' %}">Distributors</a>
+    <a href="{% url 'customers:index' %}">Customers</a>
+    <a href="{% url 'administration:index' %}">Dashboard</a>
+  </nav>
+  <main>
+    {% for message in messages %}<p class="success">{{ message }}</p>{% endfor %}
+    {% block content %}{% endblock %}
+  </main>
+</body>
+</html>

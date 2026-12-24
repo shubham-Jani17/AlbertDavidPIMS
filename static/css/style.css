@@ -1,0 +1,7 @@
+body { font-family: Arial, sans-serif; margin: 0; }
+nav { display: flex; flex-wrap: wrap; gap: 16px; padding: 16px; background: #0b4f8a; }
+nav a { color: white; text-decoration: none; }
+main { max-width: 800px; margin: auto; padding: 16px; }
+img { max-width: 100%; }
+input, textarea { max-width: 100%; box-sizing: border-box; }
+.success { color: green; }
