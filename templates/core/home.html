@@ -1,5 +1,35 @@
 {% extends "base.html" %}
+{% load static %}
+{% block title %}Home{% endblock %}
 {% block content %}
-  <h1>Welcome to AlbertDavid PIMS</h1>
-  <p>Pharmaceutical information management system.</p>
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Welcome to AlbertDavid PIMS</h1>
+      <p class="lead">
+        AlbertDavid PIMS connects healthcare providers, hospitals, and distribution partners with reliable pharmaceutical formulations, sterile parenteral solutions, and transparent product information.
+      </p>
+      <div class="actions">
+        <a class="button" href="{% url 'products:index' %}">View products</a>
+        <a class="button outline" href="{% url 'enquiries:index' %}">Submit an enquiry</a>
+      </div>
+    </div>
+    <div class="hero-media">
+      <img src="{% static 'images/hero-pharma.svg' %}" alt="AlbertDavid PIMS pharmaceutical care and cGMP supply">
+    </div>
+  </section>
+
+  <section aria-label="Company highlights">
+    <h2>How We Support Healthcare</h2>
+    <div class="cards">
+      {% for item in highlights %}
+        <article class="card">
+          <h3>{{ item.title }}</h3>
+          <p>{{ item.text }}</p>
+          <a class="card-link" href="{% url item.url_name %}">{{ item.link_label }} &rarr;</a>
+        </article>
+      {% endfor %}
+    </div>
+  </section>
+
+  {% include "includes/cta.html" %}
 {% endblock %}

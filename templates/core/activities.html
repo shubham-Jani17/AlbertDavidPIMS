@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %}Company Activities{% endblock %}
+{% block content %}
+  <section class="page-header">
+    <div>
+      <h1>Company Activities</h1>
+      <p class="lead">
+        From formulation research and cGMP manufacturing to nationwide hospital distribution and medical education, our operations focus on safety and reliability.
+      </p>
+    </div>
+    <div class="page-banner">
+      <img src="{% static 'images/company-facility.svg' %}" alt="AlbertDavid research, quality control, and distribution activities">
+    </div>
+  </section>
+
+  <div class="cards">
+    {% for item in items %}
+      <article class="card">
+        <h2>{{ item.title }}</h2>
+        <p>{{ item.text }}</p>
+      </article>
+    {% endfor %}
+  </div>
+
+  {% include "includes/cta.html" %}
+{% endblock %}

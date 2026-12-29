@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %}About the Company{% endblock %}
+{% block content %}
+  <section class="page-header">
+    <div>
+      <h1>About the Company</h1>
+      <p class="lead">
+        AlbertDavid PIMS is dedicated to advancing patient care through high-quality pharmaceutical manufacturing, sterile parenterals, and dependable institutional supply.
+      </p>
+    </div>
+    <div class="page-banner">
+      <img src="{% static 'images/company-facility.svg' %}" alt="AlbertDavid pharmaceutical R&amp;D, QA/QC, and hospital supply operations">
+    </div>
+  </section>
+
+  <div class="cards">
+    {% for pillar in pillars %}
+      <article class="card">
+        <h2>{{ pillar.title }}</h2>
+        <p>{{ pillar.text }}</p>
+      </article>
+    {% endfor %}
+  </div>
+
+  {% include "includes/cta.html" %}
+{% endblock %}

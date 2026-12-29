@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+{% load static %}
+{% block title %}Healthcare Services{% endblock %}
+{% block content %}
+  <section class="page-header">
+    <div>
+      <h1>Healthcare Services</h1>
+      <p class="lead">
+        We deliver sterile formulations, regulatory-grade manufacturing, and clinical support services tailored for hospitals, pharmacies, and healthcare partners.
+      </p>
+    </div>
+    <div class="page-banner">
+      <img src="{% static 'images/healthcare-services.svg' %}" alt="AlbertDavid clinical and healthcare services">
+    </div>
+  </section>
+
+  <div class="cards">
+    {% for item in items %}
+      <article class="card">
+        <h2>{{ item.title }}</h2>
+        <p>{{ item.text }}</p>
+      </article>
+    {% endfor %}
+  </div>
+
+  {% include "includes/cta.html" %}
+{% endblock %}

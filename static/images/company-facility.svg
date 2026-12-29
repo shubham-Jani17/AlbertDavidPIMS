@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" role="img" aria-label="Pharmaceutical research and manufacturing facility">
+  <rect width="640" height="360" rx="16" fill="#eef5fb"/>
+  <rect x="70" y="110" width="500" height="180" rx="10" fill="#ffffff" stroke="#bdd4ea" stroke-width="3"/>
+  <rect x="70" y="110" width="500" height="40" rx="10" fill="#0b4f8a"/>
+  <text x="320" y="136" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#ffffff">AlbertDavid Pharmaceutical Operations</text>
+  <rect x="105" y="175" width="120" height="85" rx="8" fill="#eaf3fb" stroke="#c3d9ee" stroke-width="2"/>
+  <text x="165" y="212" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#0b4f8a">R&amp;D</text>
+  <text x="165" y="236" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#34495e">Formulation Labs</text>
+  <rect x="260" y="175" width="120" height="85" rx="8" fill="#eaf3fb" stroke="#c3d9ee" stroke-width="2"/>
+  <text x="320" y="212" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#0b4f8a">QA / QC</text>
+  <text x="320" y="236" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#34495e">Sterile Standards</text>
+  <rect x="415" y="175" width="120" height="85" rx="8" fill="#eaf3fb" stroke="#c3d9ee" stroke-width="2"/>
+  <text x="475" y="212" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#0b4f8a">Supply</text>
+  <text x="475" y="236" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#34495e">Hospital Network</text>
+</svg>

@@ -1,0 +1,25 @@
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="{% url 'core:index' %}">AlbertDavid PIMS</a>
+    <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation">
+    <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+      <span></span>
+      <span></span>
+      <span></span>
+    </label>
+    <nav class="site-nav" aria-label="Primary navigation">
+      {% with current=request.resolver_match.view_name %}
+        <a href="{% url 'core:index' %}" class="{% if current == 'core:index' %}active{% endif %}">Home</a>
+        <a href="{% url 'core:about' %}" class="{% if current == 'core:about' %}active{% endif %}">About</a>
+        <a href="{% url 'services:index' %}" class="{% if current == 'services:index' %}active{% endif %}">Healthcare Services</a>
+        <a href="{% url 'core:activities' %}" class="{% if current == 'core:activities' %}active{% endif %}">Activities</a>
+        <a href="{% url 'products:index' %}" class="{% if current == 'products:index' %}active{% endif %}">Products</a>
+        <a href="{% url 'core:contact' %}" class="{% if current == 'core:contact' %}active{% endif %}">Contact</a>
+        <a href="{% url 'enquiries:index' %}" class="{% if current == 'enquiries:index' %}active{% endif %}">Enquiry</a>
+        {% if user.is_staff %}
+          <a href="{% url 'administration:index' %}" class="{% if current == 'administration:index' %}active{% endif %}">Dashboard</a>
+        {% endif %}
+      {% endwith %}
+    </nav>
+  </div>
+</header>

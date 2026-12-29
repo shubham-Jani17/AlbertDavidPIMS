@@ -1,0 +1,24 @@
+{% extends "base.html" %}
+{% block title %}Contact{% endblock %}
+{% block content %}
+  <h1>Contact Us</h1>
+  <p class="lead">Reach our corporate office and healthcare support desk using the details below.</p>
+
+  <div class="cards">
+    <article class="card">
+      <h2>Corporate Office</h2>
+      <p><strong>{{ contact.company_name }}</strong></p>
+      <p>{{ contact.address }}</p>
+    </article>
+    <article class="card">
+      <h2>Direct Communication</h2>
+      <p><strong>Phone:</strong> {{ contact.phone }}</p>
+      <p><strong>Email:</strong> <a href="mailto:{{ contact.email }}">{{ contact.email }}</a></p>
+      <p><strong>Business Hours:</strong> {{ contact.hours }}</p>
+    </article>
+  </div>
+
+  <p>{{ contact.support_note }}</p>
+
+  {% include "includes/cta.html" %}
+{% endblock %}

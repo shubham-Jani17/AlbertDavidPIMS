@@ -4,22 +4,21 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>AlbertDavid PIMS</title>
+  <title>{% block title %}Home{% endblock %} | AlbertDavid PIMS</title>
   <link rel="stylesheet" href="{% static 'css/style.css' %}">
 </head>
 <body>
-  <nav>
-    <a href="{% url 'core:index' %}">Home</a>
-    <a href="{% url 'products:index' %}">Products</a>
-    <a href="{% url 'services:index' %}">Services</a>
-    <a href="{% url 'enquiries:index' %}">Enquiry</a>
-    <a href="{% url 'distributors:index' %}">Distributors</a>
-    <a href="{% url 'customers:index' %}">Customers</a>
-    <a href="{% url 'administration:index' %}">Dashboard</a>
-  </nav>
-  <main>
-    {% for message in messages %}<p class="success">{{ message }}</p>{% endfor %}
+  {% include "includes/header.html" %}
+  <main class="container">
+    {% if messages %}
+      <div class="messages" role="status">
+        {% for message in messages %}
+          <p class="alert {% if message.tags %}{{ message.tags }}{% else %}success{% endif %}">{{ message }}</p>
+        {% endfor %}
+      </div>
+    {% endif %}
     {% block content %}{% endblock %}
   </main>
+  {% include "includes/footer.html" %}
 </body>
 </html>
